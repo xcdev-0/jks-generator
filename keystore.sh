@@ -1,6 +1,6 @@
-FULLNAME="my-kafka"        # Helm 릴리스 전체 이름(예: 차트 fullname). 아래 SAN엔 직접 사용하진 않음.
-NS="default"               # 네임스페이스. SAN 작성엔 직접 사용하진 않음.
-CLUSTER_DOMAIN="cluster.local"  # 클러스터 도메인. SAN 작성엔 직접 사용하진 않음.
+FULLNAME="my-kafka"        # Helm 릴리스 전체 이름(예: 차트 fullname). 
+NS="default"               # 네임스페이스.
+CLUSTER_DOMAIN="cluster.local"  # 클러스터 도메인.
 
 # === 1) SAN 목록 파일 생성 ===
 # - 현대 TLS 검증은 CN보다 SAN을 우선 사용하므로, 접속에 쓰일 모든 호스트명을 기입
